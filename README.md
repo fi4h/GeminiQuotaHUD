@@ -1,5 +1,7 @@
 # GeminiQuotaHUD
 
+[![Release](https://img.shields.io/github/v/release/fi4h/GeminiQuotaHUD?style=flat-square&color=3b82f6)](https://github.com/fi4h/GeminiQuotaHUD/releases/latest) [![Downloads](https://img.shields.io/github/downloads/fi4h/GeminiQuotaHUD/total?style=flat-square&color=10b981)](https://github.com/fi4h/GeminiQuotaHUD/releases) [![License](https://img.shields.io/github/license/fi4h/GeminiQuotaHUD?style=flat-square&color=f59e0b)](LICENSE) ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=flat-square&logo=windows) ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+
 轻量、纯本地运行的 Windows 桌面半透明配额悬浮窗，用于实时监测 **Antigravity IDE** 本地模型配额池与 **Gemini 网页版 PRO** 官方用量，同时提供独立代理测速、真实出口 IP 归属地预警、24 小时消耗趋势曲线与轻量硬件状态监控。
 
 ## 核心特性
@@ -31,13 +33,13 @@
 
 ## 开箱使用步骤（绿色免安装版）
 
-1. 从 GitHub **Releases** 下载 `GeminiQuotaHUD_win64.zip`，将压缩包内的**完整文件夹**解压到一个**独立可写目录**中，进入解压后的 `GeminiQuotaHUD` 文件夹，双击其中的 `GeminiQuotaHUD.exe` 运行（**注意：请勿单独将 `GeminiQuotaHUD.exe` 拖离同级的 `_internal` 文件夹**；所有运行时文件均生成在 `.exe` 同级目录下，支持绿色便携运行）。
+1. 从 GitHub [Releases](https://github.com/fi4h/GeminiQuotaHUD/releases/latest) 下载 `GeminiQuotaHUD_win64.zip`，将压缩包内的**完整文件夹**解压到一个**独立可写目录**中，进入解压后的 `GeminiQuotaHUD` 文件夹，双击其中的 `GeminiQuotaHUD.exe` 运行（**注意：请勿单独将 `GeminiQuotaHUD.exe` 拖离同级的 `_internal` 文件夹**；所有运行时文件均生成在 `.exe` 同级目录下，支持绿色便携运行）。
 2. 首次启动会自动在 `GeminiQuotaHUD.exe` 同级目录创建：
    - `config.json`（自动生成全新随机 `local_token`）
    - `history.db`（本地 SQLite 历史曲线数据库）
    - `userscript/gemini_tracker.user.js`（已自动填入本机端口与随机 Token 的油猴脚本）
 3. 在浏览器中安装 **Tampermonkey（篡改猴）** 扩展，右键系统托盘图标选择 **「📜 导出/查看已填密油猴脚本」**（或直接打开同级 `userscript/gemini_tracker.user.js`），将该脚本导入并启用。
-4. 打开或刷新 `https://gemini.google.com/usage`，页面右下角出现 `🟢 已同步到 HUD` 胶囊提示即表示网页端配额联动完成。
+4. 打开或刷新 [https://gemini.google.com/usage](https://gemini.google.com/usage)，页面右下角出现 `🟢 已同步到 HUD` 胶囊提示即表示网页端配额联动完成。
 5. 右键托盘图标或点击 HUD 顶部 `⚙` 按钮，可配置独立代理、托盘显示源、全局热键、硬件状态栏及 **「随 Windows 开机自动启动」**。
 
 ## 源码运行与自行打包
@@ -50,6 +52,8 @@
 ### 源码运行
 
 ```bash
+git clone https://github.com/fi4h/GeminiQuotaHUD.git
+cd GeminiQuotaHUD
 pip install -r requirements.txt
 python main.py
 ```
