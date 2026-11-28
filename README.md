@@ -2,6 +2,8 @@
 
 [![Release](https://img.shields.io/github/v/release/fi4h/GeminiQuotaHUD?style=flat-square&color=3b82f6)](https://github.com/fi4h/GeminiQuotaHUD/releases/latest) [![Downloads](https://img.shields.io/github/downloads/fi4h/GeminiQuotaHUD/total?style=flat-square&color=10b981)](https://github.com/fi4h/GeminiQuotaHUD/releases) [![License](https://img.shields.io/github/license/fi4h/GeminiQuotaHUD?style=flat-square&color=f59e0b)](LICENSE) ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=flat-square&logo=windows) ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 
+**简体中文** | [English](README_EN.md)
+
 轻量、纯本地运行的 Windows 桌面半透明配额悬浮窗，用于实时监测 **Antigravity IDE** 本地模型配额池与 **Gemini 网页版 PRO** 官方用量，同时提供独立代理测速、真实出口 IP 归属地预警、24 小时消耗趋势曲线与轻量硬件状态监控。
 
 ## 核心特性
