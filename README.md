@@ -25,11 +25,9 @@
 
 ## 界面预览
 
-## 界面预览
-
 |         主悬浮窗 & 迷你条          |          24h 消耗趋势曲线           |              设置面板              |
 | :--------------------------------: | :---------------------------------: | :--------------------------------: |
-| ![主悬浮窗](./assets/hud_main.png) | ![趋势曲线](./assets/chart_24h.png) | ![设置面板](./assets/settings.png) |
+| ![主悬浮窗](docs/screenshots/hud_main.png) | ![趋势曲线](docs/screenshots/chart_24h.png) | ![设置面板](docs/screenshots/settings.png) |
 
 ## 开箱使用步骤（绿色免安装版）
 
