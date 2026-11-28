@@ -1,0 +1,6 @@
+PySide6>=6.8.0
+httpx[socks]>=0.26.0
+psutil>=5.9.0
+
+# 打包构建依赖（仅本地生成单文件 .exe 时需要）
+# pyinstaller>=6.0.0

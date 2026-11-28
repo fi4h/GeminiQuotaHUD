@@ -1,0 +1,45 @@
+{
+  "local_server": {
+    "host": "127.0.0.1",
+    "port": 17890,
+    "local_token": ""
+  },
+  "proxy": {
+    "enabled": true,
+    "type": "http",
+    "host": "127.0.0.1",
+    "port": 7897,
+    "clash_api_url": "",
+    "clash_api_secret": ""
+  },
+  "hud": {
+    "x": 120,
+    "y": 120,
+    "width": 360,
+    "height": 420,
+    "opacity": 0.92,
+    "pinned": true,
+    "collapsed": false,
+    "click_through": false,
+    "edge_hide": true,
+    "show_hw_bar": false,
+    "tray_metric_source": "web_current"
+  },
+  "notifications": {
+    "low_watermark_percent": 20,
+    "notify_low": true,
+    "notify_refill": true,
+    "enable_reset_alert": true,
+    "enable_alert_sound": true
+  },
+  "hotkey": {
+    "toggle_hud": "Alt+J"
+  },
+  "intervals": {
+    "quota_poll_seconds": 60,
+    "proxy_ping_seconds": 60
+  },
+  "startup": {
+    "auto_start": false
+  }
+}

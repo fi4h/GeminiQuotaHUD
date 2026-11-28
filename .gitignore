@@ -1,0 +1,19 @@
+# Local runtime config, SQLite database & generated userscript (contains personal local_token)
+config.json
+history.db
+history.db-*
+userscript/
+
+# Build & packaging artifacts
+build/
+dist/
+*.spec
+*.zip
+
+# Python cache, virtual environments & logs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.log
